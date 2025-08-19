@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* common css start*/
+.container {
+    width: 1290px;
+    margin: 0 auto;
+}
+
+nav {
+    background: #FAE3B6;
+    padding: 47px 0px;
+}
+nav .box {
+    align-items: center;
+}
+
+.box {
+    display: flex;
+}
+
+ul,li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* common css end*/
+.logo-part {
+    width: 20%;
+}
+
+.menu-part {
+    width: 60%;
+}
+
+.menu-part ul {
+    display: flex;
+    column-gap: 59px;
+    cursor: pointer;
+}
+
+.menu-part ul li {
+    font-size: 24px;
+    font-weight: 600;
+    color: black;
+    font-family: "Poppins", sans-serif;
+}
+
+.button-part {
+    width: 20%;
+}
+
+.button-part a {
+    background: #FDBB57;
+    padding: 10px 15px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #050505;
+    font-family: "Poppins", sans-serif;
+    border-radius: 10px;
+    display: inline-block;
+    border: 1px solid transparent;
+    transition: .5s;
+}
+
+.button-part a:first-child {
+    margin: 5px;
+}
+
+.button-part a:hover {
+    background-color: #FAE3B6;
+    border-color: rgba(0, 0, 0, 0.10);
+    box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+    -webkit-box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+    -moz-box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+}
+/* Banar Part Start*/
+.banner {
+    background: #FAE3B6;
+    padding-top: 117px;
+    padding-bottom: 102px;
+}
+
+.banner-content {
+    width: 50%;
+}
+.banner-image {
+    width: 50%;
+}
+.banner h1 {
+    font-size: 64px;
+    font-weight: 600;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    width: 538px;
+}
+.banner p {
+    font-size: 22px;
+    font-weight: 400;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    padding-top:38px;
+    padding-bottom: 78px;
+    width: 450px;
+}
+.banner a {
+   background: black;
+   color: white;
+   padding: 25px 91px;
+   display: inline-block;
+   border-radius: 10px;
+   font-size: 24px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    transition: .5s;
+}
+/* Banar Part Start*/
+.banner a:hover {
+    background: transparent;
+    border: 1px solid black;
+    color: red;
+    box-shadow: rgba(0, 0, 0, 0.10);
+    box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+    -webkit-box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+    -moz-box-shadow: 10px 10px 5px -9px rgba(0, 0, 0, 0.76);
+}
+
+/* Collection CSS Start*/
+.collection {
+    margin-top: 217px;
+    margin-bottom: 181px;
+}
+.collection h2 {
+    text-align: center;
+    font-size: 64px;
+    font-weight: 700;
+    color: black;
+    font-family: "Frank Ruhl Libre", serif;
+}
+.container .box {
+    justify-content: space-between;
+    padding-top: 108px; 
+} 
+.collection .item {
+    width: 349px;
+    height: 402px;
+    position: relative;
+    overflow: hidden;
+}
+.collection .item img{
+    width: 100%; 
+    height: 100%;
+}
+.collection .overly {
+    width: 100%;
+    height: 100%;
+    background-color:transparent;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transition: 0.5s;
+    padding-top: 300px;
+    padding-left: 12px;
+
+}
+.collection .item:hover .overly {
+    top: 0;
+}
+.collection .item .overly a {
+    background: white;
+    padding: 9px 108px;
+    border-radius: 20px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #000;
+    font-family: "Poppins", sans-serif;;
+}
+/* Collection CSS End */
